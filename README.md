@@ -9,7 +9,7 @@
 
 ![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
 
-Фотографии растений были обработаны ИИ-редактором изображений для адаптации размера, а так же для корректировки фона и улучшения читаемости контента.
+Текущие изображения растений — ИИ-реконструкции предоставленных миниатюр, для корректной верстки и тестирования. Позже будут заменены на оригиналы.
 
 
 [Посмотреть готовый проект](https://marimche.github.io/invasive-plants-layout/)
@@ -40,7 +40,7 @@ This design has also been made responsive so it works well on different screens.
 
 ![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
 
-The plant photos were processed by an AI image editor to resize, adjust the background, and improve the perception of the content.
+The current plant images are AI‑reconstructions of the provided miniatures, intended for proper layout and testing. They will be replaced with the originals later.
 
 [View project](https://marimche.github.io/invasive-plants-layout/)
 
