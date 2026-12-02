@@ -197,7 +197,6 @@ header .header__dropdown:hover .header__dropdown-content {
 
 /* при загрузке показываем первый слайд */
 .carousel .carousel__list .carousel__item:nth-child(1) {
-	/* Только активный слайд определяет высоту страницы. */
 	position: relative;
 	inset: auto;
 	min-height: inherit;
